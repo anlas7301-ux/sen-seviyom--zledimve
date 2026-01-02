@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Esma</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ff6f91, #ffc3a0);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: white;
+      text-align: center;
+    }
+    .card {
+      background: rgba(0,0,0,0.3);
+      padding: 45px;
+      border-radius: 24px;
+      max-width: 520px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    }
+    h1 {
+      font-size: 2.4em;
+      margin-bottom: 18px;
+      letter-spacing: 1px;
+    }
+    p {
+      font-size: 1.2em;
+      line-height: 1.7;
+    }
+    .heart {
+      font-size: 3.2em;
+      margin-top: 22px;
+      animation: pulse 1.6s infinite;
+    }
+    .name {
+      font-weight: bold;
+      font-size: 1.3em;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Esma</h1>
+    <p>
+      Belki şu an her şeyi aynı yerden göremiyoruz.<br>
+      Ama kalbim hâlâ seni seçiyor.<br><br>
+      Seni suçlamıyorum,<br>
+      kendimi de savunmuyorum.<br><br>
+      Sadece şunu bilmeni istiyorum <span class="name">Esma</span>:<br>
+      Konuşmak istersek, birlikte çözeriz.<br>
+      Şimdi değilse bile…<br>
+      Ben buradayım.
+    </p>
+    <div class="heart">❤️</div>
+  </div>
+</body>
+</html>
